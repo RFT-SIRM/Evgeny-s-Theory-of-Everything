@@ -1,6 +1,10 @@
 # Changelog
 
-## 2026-12-17
+## v1.0.0 — 2026-12-17
+
+Initial versioned archival snapshot of the RFT-SIRM research synthesis and evidence archive. The release preserves the dissertation, claim ledger, current evidence snapshot, pinned source revisions, exact external certificates, machine-readable outputs, and reproducibility materials at the release commit. Its scientific scope and remaining limitations are stated in CURRENT_EVIDENCE.md and DISSERTATION.md. The title denotes a research programme, not a completed universal physical theory.
+
+## 2026-12-17 — research-state updates
 
 - Lean workflow pin moved to Evgeny-Theorem f3f0442, adding the fourth-moment theorem on Sierpiński simplex graphs of every dimension.
 - Recorded the Lean proof of the Phi-Genesis quadratic root-shift law and corrected the documents that still listed it as open.

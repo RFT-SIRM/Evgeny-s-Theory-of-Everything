@@ -1,17 +1,50 @@
 cff-version: 1.2.0
-message: "If you use this research repository, please cite it using the metadata below."
+message: "If you use this research archive, please cite the versioned release using the metadata below."
 title: "Evgeny's Theory of Everything"
 type: software
 authors:
   - family-names: "Zaprudnov"
     given-names: "Evgeny"
     affiliation: "RFT-SIRM"
-date-released: 2026-10-15
+    orcid: "https://orcid.org/0009-0007-8052-390X"
+version: 1.0.0
+date-released: 2026-12-17
 url: "https://github.com/RFT-SIRM/Evgeny-s-Theory-of-Everything"
+repository-code: "https://github.com/RFT-SIRM/Evgeny-s-Theory-of-Everything"
 license: Apache-2.0
+keywords:
+  - "recursive graph operators"
+  - "spectral graph theory"
+  - "spectral trace moments"
+  - "Sierpiński gasket"
+  - "Sierpiński simplex"
+  - "SU(2) connections"
+  - "signed Z2-flux Laplacians"
+  - "spectral decimation"
+  - "Lean 4"
+  - "formal verification"
+  - "modular arithmetic"
+  - "Chinese remainder theorem"
+  - "reproducible computation"
 abstract: >-
-  A mathematical research repository collecting formalization and computational
-  evidence concerning recursive graph operators, spectral invariants, trace
-  moments, and higher-moment recurrence conjectures. The universal higher-moment
-  recurrence remains open; finite-level coefficient certificates and numerical
-  holdouts must not be cited as an all-level proof.
+  This repository is a curated research synthesis and reproducibility archive
+  for a programme on recursive graph operators, spectral trace moments,
+  spectral invariants, and related spectral-decimation questions. It contains
+  a research dissertation, mathematical foundations, a claim-by-claim evidence
+  ledger, pinned source revisions, formal-verification provenance, exact
+  finite arithmetic certificates, numerical holdout reports, machine-readable
+  data, and scripts for reproducing selected computations. The documented
+  results include an all-level fourth-moment trace-defect identity for a
+  specified family of SU(2)-connected Sierpiński-gasket operators; a Lean-checked
+  fourth-moment identity for the specified Sierpiński-simplex model in every
+  dimension d >= 2; Lean-checked H6, H8, H10, and H12 recurrence statements on
+  their individually stated level ranges, with exact external certificates
+  and finite coefficient reconstructions explicitly distinguished from
+  Lean-kernel proofs; a Lean-checked least-eigenvalue convergence result and
+  quadratic root-shift limit for a separately defined signed-Z2-flux graph
+  matrix family; and an exact limit and finite-level remainder theorem for a
+  separately defined scalar invariant. Finite numerical holdouts and exact
+  modular/CRT certificates are retained with their assumptions and limits.
+  The SU(2) and signed-Z2 models are distinct, and no equivalence between them
+  is claimed. Several formalization and structural questions remain open. The
+  title denotes a research programme, not a completed universal physical theory.
