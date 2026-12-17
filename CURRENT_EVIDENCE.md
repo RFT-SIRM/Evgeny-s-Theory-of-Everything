@@ -1,6 +1,6 @@
 # Current evidence snapshot
 
-**Snapshot date: 23 November 2026; H12 status updated 27 November 2026 (sections 8 and 9).** This file is the authoritative current status of the research strands represented in this synthesis archive. The repository title names a research programme; it is not a claim that a universal theory or a cross-model theorem has been completed.
+**Snapshot date: 17 December 2026.** Sections 10 to 12 record the latest source state and supersede older pins and open items where they differ. This file is the authoritative current status of the research strands represented in this synthesis archive. The repository title names a research programme; it is not a claim that a universal theory or a cross-model theorem has been completed.
 
 ## 1. Pinned source projects
 
@@ -51,7 +51,7 @@ This is a distinct operator family; these claims do not prove an SU(2) trace-mom
 - PR #28 proves shifted quadratic-form bounds for levels at least 6.
 - PR #29 proves uniqueness of the A1 root in the bootstrap window and convergence of selected roots as Rayleigh minima of the shifted quadratic form.
 
-This is not yet an operator eigenvalue theorem. The eigenvalue formulation, explicit closed form, proposed quadratic law, and small levels \(N<6\) remain open. Gate A's complete exceptional-set criterion remains open; the mass-index fit is not an established predictive law.
+Later merged work identifies the selected root with the least eigenvalue and proves the quadratic root-shift law (section 11). An explicit closed form and the small levels \(N<6\) remain open. Gate A's complete exceptional-set criterion remains open; the mass-index fit is not an established predictive law.
 
 ## 4. Separate scalar-invariant theorem
 
@@ -63,7 +63,7 @@ The page [exact_invariant_limit.md](theorems/exact_invariant_limit.md) records t
 2. Formalize the exact finite H10 coefficient reconstruction in Lean, if a maintainable kernel-level proof is feasible; the source-reconstructed modular/CRT certificate is already complete.
 3. Extend the H6 path-class cancellation result beyond the finite first-level calculation.
 4. Complete Phi-Genesis Gate A and the full exceptional-set criterion.
-5. Establish a quantitative uniform tail estimate and prove or refute the proposed quadratic root-shift asymptotic in Phi-Genesis; least-eigenvalue identification and convergence are already Lean-checked for its internal graph matrices.
+5. Give an effective finite-index error bound and an explicit characterization of the limiting constant in Phi-Genesis.
 6. Prove a precise bridge between the SU(2)-connected operators and signed-Z2-flux Laplacians, if such a bridge exists.
 
 ## 6. Evidence policy
@@ -103,3 +103,33 @@ Later upstream commits (through `main` 46dcd2b) record the explicit forms $D_3^{
 **Cross-check in this archive.** [`computational/h12_explicit_formula_crosscheck.py`](computational/h12_explicit_formula_crosscheck.py) compares those explicit forms with the CRT certificate [`h12_residual_certificate.json`](computational/data/h12_residual_certificate.json), which comes from a separate implementation of the pinned graph and operator definitions. It checks, in exact arithmetic: (1) the circle reduction $c^2\mapsto1-s^2$ of $-64s^2Q_{12}$ equals the certificate's 13-term reduced polynomial exactly; (2) $-64\,Q_{12}(0,1)=-634{,}073{,}536$ equals the certified residual at $\theta=\pi$ for $m=3,\ldots,7$; (3) the closed form $D_m^{(12)}(\pi)=-18{,}343{,}742{,}592\cdot3^{m-3}+317{,}036{,}768$ equals the certified $D_m(\pi)$ for $m=3,\ldots,8$. The unit test `computational/test_h12_explicit_formula_crosscheck.py` runs these checks in the modular-certificate workflow. The full polynomial $D_3=32s^2Q_3$ is confirmed here only at $\theta=\pi$.
 
 **Boundary.** Lean-checked: the recurrence and affine closed form for $m\ge3$, with $D_3$ and $C_{12}$ kept as exact finite trace expressions. Exact external certificates, not Lean-kernel theorems: the identification of $D_3$ and $C_{12}$ with the explicit polynomials above. The H12 boundary-word contraction of 23 November remains the paper-level account of the corner-transport argument; the Lean proof is the upstream one named above.
+
+## 10. Higher dimensions (17 December 2026)
+
+The Lean build pin is now [Evgeny-Theorem @ f3f0442](https://github.com/RFT-SIRM/Evgeny-Theorem/commit/f3f0442c2070d938d72a7487260d1a50784ab687). The six operator-definition files behind the exact certificates are unchanged since `4ccfae17`.
+
+For every $d\ge2$, $m\ge1$ and real $\theta$, on the Sierpiński simplex graph $SG_d(m)$ with one rotation about $X$, $Y$ or $Z$ (cell index modulo three) on the first edge of each cell, oriented by the vertex order of the cell,
+
+$$
+\mathrm{Tr}\,H^4-\mathrm{Tr}\,H_{\mathrm C}^4=-16\,(N_{\mathrm{diff}}(d)-1)\,(d+1)^{m-1}\sin^2(\theta/2),
+$$
+
+where $N_{\mathrm{diff}}(d)$ counts the pairs of cells of one block with different axes. Lean names: `trace_defect_sg_xyz_of_axes`, `trace_defect_sg_ne_zero_of_axes`, `pairCount_eq_two_mul_nDiff_sub_one`. The orientation differs from that of the gasket theorem, so at $d=2$ the two formulas agree only at $m=1$. The agreement of the Lean coordinate model with the Python graph builder is checked by tests, not in Lean.
+
+## 11. Phi-Genesis: quadratic root-shift law (17 December 2026)
+
+Source: [Phi-Genesis @ 4f4226e](https://github.com/RFT-SIRM/Phi-Genesis/commit/4f4226e9eb967bf6e95381c049f10ce1f65d0a7d). This archive does not build Phi-Genesis.
+
+With $\lambda_n$ the selected $A_1$ root at level $6+n$, $\delta_n=\lambda_{n+1}-\lambda_n$, $\lambda_\infty$ its limit and $A_\infty$ the limiting diagonal derivative, Lean proves
+
+$$
+\lim_{n\to\infty}\frac{\delta_{n+1}}{\delta_n^2}=-\frac{A_\infty}{2\lambda_\infty}
+$$
+
+(`schurBootstrapA1AtLevel_rootSequence_quadratic_shift_tendsto`). Still open: an effective finite-index error bound for this ratio, a sharper enclosure or explicit characterization of $\lambda_\infty$, the Gate A exceptional set, and the identification with the external $\theta=2\pi$ operator.
+
+## 12. Radion / Wilson-line sector (17 December 2026)
+
+Source: [RFT-Cosmology-Genesis @ f70cd8a](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/commit/f70cd8a1104262fac74bba8ccb20fd9e5595e6b5).
+
+A finite, classical numerical study of the homogeneous radion / Wilson-line system gives a **negative result**: without an external fluid, the tested initial data give no radiation-like phase. Of 180 trajectories, 168 turn into contraction and the 12 symmetric ones keep expanding for the whole budget of 8 e-folds ([closing report](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/blob/f70cd8a1104262fac74bba8ccb20fd9e5595e6b5/research/ISSUE11_CLOSING_REPORT_2026-12-17.md)). This is not a Lean theorem, not a proof of global behaviour and not an observational statement. A radiation sector derived from the five-dimensional action remains open ([Issue #27](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/issues/27)).

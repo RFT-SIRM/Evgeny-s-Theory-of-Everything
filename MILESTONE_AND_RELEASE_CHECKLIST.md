@@ -24,7 +24,8 @@
 - [ ] Formalize the finite H6 2→3 bridge in Lean.
 - [ ] Formalize the finite H8 2→3 bridge in Lean.
 - [ ] Extend H6 path-class cancellation beyond the finite first-level calculation.
-- [ ] Prove a quantitative uniform tail bound and establish/refute the proposed quadratic root-shift law in Phi-Genesis.
+- [x] Phi-Genesis quadratic root-shift limit for the selected A1 roots is Lean-checked.
+- [ ] Give an effective finite-index error bound for that ratio.
 - [ ] Complete the Phi-Genesis Gate A exceptional-set characterization.
 - [ ] Prove any proposed SU(2)/signed-Z2 cross-model bridge.
 

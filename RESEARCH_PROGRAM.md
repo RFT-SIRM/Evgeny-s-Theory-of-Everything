@@ -22,7 +22,7 @@ The next mathematical tasks are narrowly scoped: formalize the H6/H8 finite base
 
 The pinned Lean source proves the graph-matrix corner-response bridge, strict pivot positivity in the bootstrap window, uniqueness of the selected A1 root, identification of that root with the least eigenvalue of its explicitly defined graph matrix Q_(6+n), convergence of the least-eigenvalue sequence, and transfer to the gauge-equivalent signed matrix. The limit is enclosed in an exact rational interval of width 2·10^-36 and is a zero of the limiting A1 characteristic.
 
-Remaining tasks are a quantitative uniform tail bound, explicit identification of the limiting constant, proof or refutation of the quadratic root-shift asymptotic, the complete Gate A exceptional-set criterion, extension beyond the stated levels, and exact identification with the external theta=2π local-face operator. The mass-index fit remains exploratory and is not a predictive law. This archive records the upstream result only; it does not modify Phi-Genesis.
+Remaining tasks are an effective error bound for the quadratic root-shift ratio, explicit identification of the limiting constant, the complete Gate A exceptional-set criterion, extension beyond the stated levels, and exact identification with the external theta=2π local-face operator. The quadratic root-shift limit itself is Lean-proved upstream. The mass-index fit remains exploratory and is not a predictive law. This archive records the upstream result only; it does not modify Phi-Genesis.
 
 ## Workstream D — Cross-model bridge
 

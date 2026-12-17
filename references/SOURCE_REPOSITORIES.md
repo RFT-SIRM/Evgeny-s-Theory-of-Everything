@@ -5,6 +5,7 @@
 URL: [RFT-SIRM/Evgeny-Theorem](https://github.com/RFT-SIRM/Evgeny-Theorem)  
 Pinned revision (exact certificates): [4ccfae17ae8d1ed8c9f1c1488ecec87fe9c97d9f](https://github.com/RFT-SIRM/Evgeny-Theorem/commit/4ccfae17ae8d1ed8c9f1c1488ecec87fe9c97d9f)  
 Lean build pin (since 27 November 2026): [f2d0669066e45e0bf8525bd0b4caf27177986805](https://github.com/RFT-SIRM/Evgeny-Theorem/commit/f2d0669066e45e0bf8525bd0b4caf27177986805) — contains the H12 Lean recurrence for m ≥ 3; the six operator-definition files are identical at both revisions.
+Lean build pin (since 17 December 2026): [Evgeny-Theorem @ f3f0442](https://github.com/RFT-SIRM/Evgeny-Theorem/commit/f3f0442c2070d938d72a7487260d1a50784ab687) — adds the theorem on Sierpiński simplex graphs.
 
 Current evidence boundary:
 - H4 all-angle closed formula is Lean-checked for every m ≥ 1.
@@ -23,7 +24,7 @@ Current evidence boundary:
 - Strict pivot positivity in the bootstrap window was merged in PR #27.
 - Shifted quadratic-form interval/nonnegativity results for levels at least 6 were merged in PR #28.
 - A1-root uniqueness and convergence of selected roots as Rayleigh minima of the shifted quadratic form were merged in PR #29.
-- These statements do not yet prove the operator eigenvalue formulation, the proposed quadratic law, or the cases below level 6.
+- Later work proves the least-eigenvalue identification and the quadratic root-shift limit; current source: [Phi-Genesis @ 4f4226e](https://github.com/RFT-SIRM/Phi-Genesis/commit/4f4226e9eb967bf6e95381c049f10ce1f65d0a7d). Cases below level 6 remain outside these statements.
 - Gate A's full exceptional-set criterion remains open; the mass-index fit is not an established predictive law.
 
 ## 3. Exact scalar-invariant limit
@@ -34,6 +35,8 @@ Source commit: [2a7782a8a56181313808019202089f167cf09cc2](https://github.com/RFT
 Formal result: PR #3 merged on 16 October 2026. Lean theorem rftInvariant_tendsto, exact remainder rftInvariant_remainder, and exact decomposition rftInvariant_exact_decomposition; post-merge Lean CI [run 38904548580](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/actions/runs/38904548580).
 
 Boundary: this result proves the limit and exact finite-level remainder for the defined scalar formula only. It does not establish an observational fit, physical cosmological interaction, or bridge to either operator family above.
+
+Radion / Wilson-line numerical study: [RFT-Cosmology-Genesis @ f70cd8a](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/commit/f70cd8a1104262fac74bba8ccb20fd9e5595e6b5), [closing report](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/blob/f70cd8a1104262fac74bba8ccb20fd9e5595e6b5/research/ISSUE11_CLOSING_REPORT_2026-12-17.md). Negative result for a radiation sector; open work in [Issue #27](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/issues/27).
 
 ## Provenance requirements
 
