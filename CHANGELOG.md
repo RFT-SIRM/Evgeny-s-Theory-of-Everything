@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-17
+
+- Lean workflow pin moved to Evgeny-Theorem f3f0442, adding the fourth-moment theorem on Sierpiński simplex graphs of every dimension.
+- Recorded the Lean proof of the Phi-Genesis quadratic root-shift law and corrected the documents that still listed it as open.
+- Recorded the negative radiation-sector result of the radion / Wilson-line study and added OP-9.
+- Dissertation version 2.0.
+
 ## 2026-11-27
 
 - Updated the Lean workflow pin to Evgeny-Theorem f2d0669, the first revision with the Lean proof of the H12 recurrence for m ≥ 3; recorded that the six operator-definition files behind the exact certificates are unchanged since 4ccfae17.

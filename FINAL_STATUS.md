@@ -28,10 +28,18 @@
 - Lean-kernel proofs of the finite H12 identities D_3=32 s² Q_3 and C_12=−64 s² Q_12.
 - A Lean-kernel formalization of the finite H10 coefficient expansion, if a maintainable proof is feasible.
 - An all-level path-class explanation for higher-moment cancellation.
-- Phi-Genesis quantitative uniform tail bound, explicit limiting-constant identification, proposed quadratic root-shift law, Gate A exceptional-set characterization, and small-level extension.
+- Phi-Genesis effective error bound for the quadratic ratio, explicit limiting-constant identification, Gate A exceptional-set characterization, and small-level extension.
 - Complete Gate A exceptional-set characterization.
 - Any proved bridge between the SU(2) and signed-Z2 operator families.
 
 ## Merge decision
 
 This repository is maintained as a carefully sourced research synthesis, not as a completed universal theory and not as a claim of equivalence between the distinct operator models. The H10 source-reconstruction files, report, exact artifact, and CI workflow are published together on main.
+
+## Update, 17 December 2026
+
+- The theorem on Sierpiński simplex graphs of every dimension d ≥ 2 is Lean-checked upstream and built by the pinned workflow.
+- The Phi-Genesis quadratic root-shift limit is Lean-checked upstream.
+- The radion / Wilson-line study is closed with a negative numerical result; a radiation sector remains open ([Issue #27](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/issues/27)).
+
+No bridge between the operator families and no physical theory of everything is claimed.

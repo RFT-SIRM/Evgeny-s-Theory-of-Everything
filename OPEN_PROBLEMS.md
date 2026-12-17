@@ -26,7 +26,7 @@ The H6 first-level closed-walk classification is a finite exact calculation. Det
 Phi-Genesis has Lean-checked the selected A1 root as the least eigenvalue of its internally defined Q_{6+n}, convergence of the least-eigenvalue sequence, and transfer to the gauge-equivalent signed matrix. The next questions are separate:
 
 1. prove a quantitative uniform tail estimate and identify the limiting constant explicitly;
-2. prove or refute the proposed quadratic root-shift asymptotic;
+2. give an effective finite-index error bound for the quadratic root-shift ratio (the limit itself is now Lean-proved; see CURRENT_EVIDENCE.md, section 11);
 3. complete the Gate A exceptional-set criterion;
 4. extend any desired statements to levels outside the current theorem range;
 5. establish the exact relation, if any, to the external theta=2π local-face operator.
@@ -63,3 +63,9 @@ The all-level recurrence and its Lean formalization are done upstream: `defectO1
 ## OP-8 progress — degree-12 boundary contraction (23 November 2026)
 
 The trace-word reduction for H12 is now closed conditionally on the source gluing/locality hypotheses: odd numbers of N factors vanish, and even strata reduce to 2×2 diagonal corner-block products. The apparent 48 long-gap cases at the level-3 transition do not create off-diagonal trace terms. Radius-five locality has a paper-level recursive argument and independent finite audits, but has not yet been formalized in Lean. Remaining work: complete the H12 copy-A/B/C transfer bookkeeping, deduce the all-level constant boundary correction for every m ≥ 3, and formalize the radius-five and degree-12 trace-word arguments in Lean. The finite CRT certificate through level 8 remains external evidence, not a kernel theorem. See [H12 boundary-contraction report](computational/H12_BOUNDARY_DIAGONAL_CONTRACTION_2026-11-23.md).
+
+## OP-9 — A radiation sector from the five-dimensional action
+
+A finite, classical numerical study of the homogeneous radion / Wilson-line system gives a **negative result**: without an external fluid, the tested initial data give no radiation-like phase. Of 180 trajectories, 168 turn into contraction and the 12 symmetric ones keep expanding for the whole budget of 8 e-folds ([closing report](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/blob/f70cd8a1104262fac74bba8ccb20fd9e5595e6b5/research/ISSUE11_CLOSING_REPORT_2026-12-17.md)). This is not a Lean theorem, not a proof of global behaviour and not an observational statement. A radiation sector derived from the five-dimensional action remains open ([Issue #27](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/issues/27)).
+
+Open: particle production with backreaction, thermalization, metric-coupled perturbations, and behaviour beyond the contraction cutoff.

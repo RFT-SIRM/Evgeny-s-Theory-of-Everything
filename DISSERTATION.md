@@ -6,8 +6,8 @@
 
 **Author:** Evgeny Zaprudnov  
 **Research group:** RFT-SIRM  
-**Version:** 1.0  
-**Date:** 15 October 2026
+**Version:** 2.0 (1.0: 15 October 2026)  
+**Date:** 17 December 2026
 
 ## Abstract
 
@@ -18,6 +18,8 @@ For moments $p\in\{6,8,10\}$, let $\Delta_m^{(p)}(\theta)$ denote the trace defe
 A separate, cross-project result now recorded in this synthesis archive proves the exact limit and finite-level remainder for a defined scalar invariant; its source proof is maintained in RFT-Cosmology-Genesis. This result is documented independently and is not presented as an all-level higher-moment recurrence or as a physical cosmological law.
 
 A second research strand studies signed Z2-flux Laplacians and spectral decimation. Its exceptional-value criterion remains open, exploratory mass-index patterns are not established predictive laws, and no equivalence with the SU(2) operators is assumed. The remaining SU(2) tasks include Lean-kernel closure of the finite H6/H8 base transitions, optional Lean-kernel formalization of the exact external H10 coefficient reconstruction, and further path-class analysis. Any cross-model bridge still requires a precise mapping and proof.
+
+**Added in version 2.0.** The fourth-moment trace defect is Lean-checked on Sierpiński simplex graphs of every dimension (Section 3.1); the quadratic root-shift law of the signed-flux programme is Lean-checked (Section 7.1); and a numerical study of the radion / Wilson-line system gives a negative result for a radiation sector (Section 8.1). Where earlier sections describe these points as open, these subsections supersede them.
 
 **Keywords:** spectral graph theory; trace moments; Sierpinski graphs; SU(2) connections; Fourier coefficients; modular arithmetic; CRT; Lean; spectral decimation; reproducible computation.
 
@@ -80,6 +82,16 @@ The fourth-moment theorem does not automatically imply a recurrence for $H^6$, $
 - H^4: reported as formally proved upstream and checked by the pinned Lean build.
 - H^6 and H^8: Lean recurrences for $m\ge3$, with exact external $2\to3$ base-transition certificates not yet formalized in Lean.
 - H^10: unconditional Lean recurrence for $m\ge4$ and affine form for $m\ge5$. Its level-five correction is now reconstructed from the pinned finite graph/operator definitions by exact three-prime modular expansion and signed CRT. The coefficient expansion is an exact external certificate, not a Lean-kernel theorem.
+
+### 3.1 Every dimension
+
+For every $d\ge2$, $m\ge1$ and real $\theta$, on the Sierpiński simplex graph $SG_d(m)$ with one rotation about $X$, $Y$ or $Z$ (cell index modulo three) on the first edge of each cell, oriented by the vertex order of the cell,
+
+$$
+\mathrm{Tr}\,H^4-\mathrm{Tr}\,H_{\mathrm C}^4=-16\,(N_{\mathrm{diff}}(d)-1)\,(d+1)^{m-1}\sin^2(\theta/2),
+$$
+
+where $N_{\mathrm{diff}}(d)$ counts the pairs of cells of one block with different axes. Lean names: `trace_defect_sg_xyz_of_axes`, `trace_defect_sg_ne_zero_of_axes`, `pairCount_eq_two_mul_nDiff_sub_one`. The orientation differs from that of the gasket theorem, so at $d=2$ the two formulas agree only at $m=1$. The agreement of the Lean coordinate model with the Python graph builder is checked by tests, not in Lean.
 
 ## 4. Exact finite-level modular/CRT certificate
 
@@ -151,6 +163,16 @@ Gate A remains open: simple exclusions of a small exceptional set have not produ
 
 A fitted or selected mass-index pattern is not a predictive physical law without a stated selection mechanism, a prospective prediction protocol, and held-out validation. No equivalence between the SU(2)-connected operators and signed Z2-flux Laplacians is assumed. A bridge must specify both operator families, a map between them, boundary conditions and exceptional cases, preserved quantities, and a proof—or a falsifiable conjecture clearly labelled as such.
 
+### 7.1 Convergence and the quadratic root-shift law
+
+The selected $A_1$ roots are the least eigenvalues of the internally defined graph matrices and converge to a limit in an exact rational interval of width $2\cdot10^{-36}$. With $\lambda_n$ the selected $A_1$ root at level $6+n$, $\delta_n=\lambda_{n+1}-\lambda_n$, $\lambda_\infty$ its limit and $A_\infty$ the limiting diagonal derivative, Lean proves
+
+$$
+\lim_{n\to\infty}\frac{\delta_{n+1}}{\delta_n^2}=-\frac{A_\infty}{2\lambda_\infty}
+$$
+
+(`schurBootstrapA1AtLevel_rootSequence_quadratic_shift_tendsto`). Still open: an effective finite-index error bound for this ratio, a sharper enclosure or explicit characterization of $\lambda_\infty$, the Gate A exceptional set, and the identification with the external $\theta=2\pi$ operator.
+
 ## 8. Reproducibility and formal verification
 
 The repository distinguishes:
@@ -194,6 +216,10 @@ $$
 The full statement, algebraic derivation, Lean theorem names, source commit, and CI evidence are kept in [the exact invariant limit theorem dossier](theorems/exact_invariant_limit.md). The source proof is maintained separately in [RFT-Cosmology-Genesis](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis); it was merged in PR #3, and the post-merge Lean build passed.
 
 This is recorded as a related formalized scalar result, not as evidence for the higher-moment theorem ranges beyond their stated assumptions, an observational CMB fit, a physical interaction, or an equivalence among the distinct operator models.
+### 8.1 Radion / Wilson-line sector: a negative result
+
+A finite, classical numerical study of the homogeneous radion / Wilson-line system gives a **negative result**: without an external fluid, the tested initial data give no radiation-like phase. Of 180 trajectories, 168 turn into contraction and the 12 symmetric ones keep expanding for the whole budget of 8 e-folds ([closing report](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/blob/f70cd8a1104262fac74bba8ccb20fd9e5595e6b5/research/ISSUE11_CLOSING_REPORT_2026-12-17.md)). This is not a Lean theorem, not a proof of global behaviour and not an observational statement. A radiation sector derived from the five-dimensional action remains open ([Issue #27](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/issues/27)).
+
 ## 9. Limitations
 
 1. **Finite levels:** the modular certificate covers specified transitions, not infinitely many levels.
@@ -287,6 +313,9 @@ This checks repository structure and provenance references, not mathematical val
 | H6/H8 recurrence for m >= 3 | LEAN-CHECKED | Their finite 2-to-3 transitions are exact external certificates, not yet Lean-kernel theorems |
 | H10 recurrence for m >= 4 and affine form for m >= 5 | LEAN-CHECKED | Radius-four transport and recurrence are proved in the pinned Lean source |
 | H10 level-five recurrence constant | EXACT EXTERNAL SOURCE-RECONSTRUCTED CRT CERTIFICATE | Direct finite graph/operator reconstruction at levels 5 and 6; three-prime modular expansion and signed CRT under an explicit coefficient bound; not a Lean-kernel coefficient theorem |
+| Fourth-moment trace defect on Sierpiński simplex graphs, d >= 2 | LEAN-CHECKED | Specified orientation and axes; model agreement with the Python builder is tested only |
+| Quadratic root-shift law of the selected signed-flux roots | LEAN-CHECKED | Limit only; no effective finite-index error bound |
+| Radiation-like phase from radion / Wilson-line zero modes | Not established | Negative finite-grid numerical result |
 | Structural explanation of 1→2 exception | Open | Correction is certified; recursive cause is not derived |
 | Complete Gate A exceptional-value criterion | Open / not established | Existing diagnostic does not close all cases |
 | Predictive mass-index law | Not established | Needs a derived mechanism and prospective held-out tests |

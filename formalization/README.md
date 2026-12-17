@@ -12,7 +12,11 @@ The primary SU(2)-operator formalization is maintained in [RFT-SIRM/Evgeny-Theor
 
 The source state was built successfully by [Lean CI run 42481191661](https://github.com/RFT-SIRM/Evgeny-Theorem/actions/runs/42481191661) at commit a7b732a04d1b4e619cd050b2b643daf491e86fa2. The current pin 4ccfae is 14 commits ahead; its compare contains only documentation/HTML changes and no Lean source changes. The synthesis PR must still pass its own pinned build on the exact PR head before merge.
 
+**Current build pin (17 December 2026):** [Evgeny-Theorem @ f3f0442](https://github.com/RFT-SIRM/Evgeny-Theorem/commit/f3f0442c2070d938d72a7487260d1a50784ab687). The paragraphs above record the earlier pin used by the exact certificates.
+
 ## Formal results represented
+
+- H4 on Sierpiński simplex graphs: trace_defect_sg_xyz_of_axes and trace_defect_sg_ne_zero_of_axes, d ≥ 2, m ≥ 1, all real angles.
 
 - H4: traceDefect_closed, all m ≥ 1, all real angles.
 - H6: defectO6_num_growth_recurrence and defectO6_num_affine_growth, m ≥ 3; finite 2→3 polynomial certificate is external to Lean.

@@ -18,6 +18,8 @@ The standalone research dissertation by **Evgeny Zaprudnov** consolidates the pr
 
 The current milestone is a reproducible synthesis of Lean-checked H4; H6/H8 recurrences with exact external finite base-transition certificates; the unconditional H10 recurrence and affine form; the H12 recurrence and affine form from level 3 (Lean-checked in the pinned upstream build, with an exact external certificate for its explicit polynomial); the signed-Z2 least-eigenvalue identification and convergence theorem for the explicitly defined internal graph matrices; and the exact limit of a separate scalar invariant. The source pins, theorem ranges, and proof boundaries are recorded in [CURRENT_EVIDENCE.md](CURRENT_EVIDENCE.md).
 
+**Added 17 December 2026:** the fourth-moment theorem on Sierpiński simplex graphs of every dimension, the Lean proof of the Phi-Genesis quadratic root-shift law, and a negative result for a radiation sector in the radion / Wilson-line study. Details: [CURRENT_EVIDENCE.md](CURRENT_EVIDENCE.md), sections 10 to 12.
+
 ### Higher-moment holdouts
 
 For $H^6,H^8,H^{10}$, the recurrence coefficient is fixed from levels 3 and 4 and then tested on held-out levels. The level-5 test covers 13 predeclared angles $\theta=k\pi/12$, $k=0,\ldots,12$. The level-6 test covers $0,\pi/2,\pi$. A separate sparse-matrix-power holdout tests levels 1–7 at five angles without using eigenspectra; Fourier coefficient candidates are reconstructed from 21 samples and checked at seven off-grid angles. Direct matrix-power traces are also compared with eigenvalue-power sums on levels 1–4.
@@ -53,13 +55,27 @@ Source: [RFT-SIRM/Evgeny-Theorem](https://github.com/RFT-SIRM/Evgeny-Theorem).
 The source project formally proves the fourth-moment trace-defect identity $\Delta_m(H^4,\theta)=\mathrm{Tr}(H_C^4)-\mathrm{Tr}(H_{C'}^4)=-16(3^{m-1}+1)\sin^2(\theta/2)$ for $m\ge1$
 for its specified operator definitions and assumptions, with a Lean 4 formalization. The synthesis CI builds a pinned source revision. Higher moments $H^6,H^8,H^{10}$ are a separate research program and are not covered by that theorem.
 
+#### Every dimension
+
+For every $d\ge2$, $m\ge1$ and real $\theta$, on the Sierpiński simplex graph $SG_d(m)$ with one rotation about $X$, $Y$ or $Z$ (cell index modulo three) on the first edge of each cell, oriented by the vertex order of the cell,
+
+$$
+\mathrm{Tr}\,H^4-\mathrm{Tr}\,H_{\mathrm C}^4=-16\,(N_{\mathrm{diff}}(d)-1)\,(d+1)^{m-1}\sin^2(\theta/2),
+$$
+
+where $N_{\mathrm{diff}}(d)$ counts the pairs of cells of one block with different axes. Lean names: `trace_defect_sg_xyz_of_axes`, `trace_defect_sg_ne_zero_of_axes`, `pairCount_eq_two_mul_nDiff_sub_one`. The orientation differs from that of the gasket theorem, so at $d=2$ the two formulas agree only at $m=1$. The agreement of the Lean coordinate model with the Python graph builder is checked by tests, not in Lean.
+
 ### Signed Z₂-flux and spectral decimation
 
 Source: [RFT-SIRM/Phi-Genesis](https://github.com/RFT-SIRM/Phi-Genesis).
 
-This project studies signed graph Laplacians, spectral decimation with boundary/corner corrections, inertia computations, and exploratory spectral or mass-index patterns. Its merged Lean work proves the Schur corner-response bridge, strict pivot positivity in the bootstrap window, uniqueness of the selected A1 root, identification of that root with the least eigenvalue of the internally defined graph matrix Q_(6+n), convergence of the least-eigenvalue sequence, and transfer to the gauge-equivalent signed matrix. The limit lies in an exact rational interval of width 2·10^-36. These statements apply to the specified internal graph matrices; they do not identify them with the external theta=2π local-face operator. Still open are an effective uniform tail estimate, an explicit limiting-constant characterization, proof or refutation of the quadratic root-shift law, the complete Gate A exceptional-set criterion, and any extension beyond the stated level range. The mass-index rule is not established as predictive.
+This project studies signed graph Laplacians, spectral decimation with boundary/corner corrections, inertia computations, and exploratory spectral or mass-index patterns. Its merged Lean work proves the Schur corner-response bridge, strict pivot positivity in the bootstrap window, uniqueness of the selected A1 root, identification of that root with the least eigenvalue of the internally defined graph matrix Q_(6+n), convergence of the least-eigenvalue sequence, and transfer to the gauge-equivalent signed matrix. The limit lies in an exact rational interval of width 2·10^-36. These statements apply to the specified internal graph matrices; they do not identify them with the external theta=2π local-face operator. Still open are an effective uniform tail estimate, an explicit limiting-constant characterization, an effective error bound for the proved quadratic root-shift law, the complete Gate A exceptional-set criterion, and any extension beyond the stated level range. The mass-index rule is not established as predictive.
 
 No equivalence between the SU(2)-connected operators and signed Z₂-flux Laplacians is assumed. A bridge between them remains an open research question.
+
+### Radion / Wilson-line study
+
+A finite, classical numerical study of the homogeneous radion / Wilson-line system gives a **negative result**: without an external fluid, the tested initial data give no radiation-like phase. Of 180 trajectories, 168 turn into contraction and the 12 symmetric ones keep expanding for the whole budget of 8 e-folds ([closing report](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/blob/f70cd8a1104262fac74bba8ccb20fd9e5595e6b5/research/ISSUE11_CLOSING_REPORT_2026-12-17.md)). This is not a Lean theorem, not a proof of global behaviour and not an observational statement. A radiation sector derived from the five-dimensional action remains open ([Issue #27](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/issues/27)).
 
 ### Exact scalar-invariant limit theorem
 
