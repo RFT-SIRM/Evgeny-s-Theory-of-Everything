@@ -1,15 +1,17 @@
 > **Current status update — 17 December 2026.** The pinned Lean source includes the Sierpiński-gasket H4 identity, the H6/H8 recurrences from level 3, the unconditional H10 recurrence from level 4 with affine form from level 5, the H12 recurrence and affine form from level 3, and the Sierpiński-simplex H4 identity for every dimension d >= 2 and level m >= 1. The finite H6/H8 base transitions and the explicit finite coefficient identifications for H10/H12 remain exact external certificates, not Lean-kernel theorems. Separate projects record the Lean-checked signed-flux least-eigenvalue convergence and quadratic root-shift limit, an exact scalar-invariant limit, and a negative finite numerical result for the tested radion / Wilson-line radiation scenario. The operator families remain distinct; no cross-model equivalence or completed physical theory is claimed. See CURRENT_EVIDENCE.md for exact assumptions, source pins, and evidence boundaries.
 
-# Recursive Graph Operators, Spectral Trace Defects, and Higher-Moment Recurrence
+# The RFT-SIRM Programme: Spectral Trace Defects, the Lowest Eigenvalue of Signed Gasket Laplacians, and Reduced Cosmology
 
 ## Research dissertation
 
 **Author:** Evgeny Zaprudnov  
 **Research group:** RFT-SIRM  
-**Version:** 2.0 (1.0: 15 October 2026)  
+**Version:** 3.0 (2.0: 17 December 2026; 1.0: 15 October 2026)  
 **Date:** 17 December 2026
 
 ## Abstract
+
+This dissertation is the synthesis of three research parts on recursively defined graph operators and their uses, each maintained in its own repository with its own dissertation. Part I (Evgeny-Theorem) proves, in Lean 4, an exact fourth-moment trace defect for SU(2)-connected operators on the Sierpiński gasket and on Sierpiński simplices of every dimension, together with all-level recurrences for higher moments within stated ranges. Part II (Phi-Genesis) proves that the least eigenvalues of the signed and signless gasket Laplacians converge, with an exact rational enclosure of the limit and an exact quadratic law for the increments. Part III (RFT-Cosmology-Genesis) proves the exact remainder, limit and bounds of the normalized fourth-moment invariant, defines a phenomenological photon-sector coupling whose positivity condition is a theorem, and reports a negative numerical result for a radiation sector in a radion and Wilson-line system. The parts use different operators. No bridge between them is proved, and no physical theory is claimed. The sections after the programme overview are the detailed record of Part I as it stood in this archive, with the later additions marked.
 
 This dissertation consolidates a research programme concerning trace defects of recursively constructed graph operators, focusing on Sierpinski-gasket approximations, SU(2)-connected operators, higher even trace moments, and a separate programme on signed Z2-flux Laplacians and spectral decimation. It distinguishes Lean-checked all-level recurrences within their stated ranges, exact external finite-level coefficient certificates, and numerical holdouts. It keeps these evidence categories separate and records the remaining formalization and structural questions.
 
@@ -24,6 +26,65 @@ The pinned Lean build also proves the H12 all-angle recurrence and affine closed
 **Added in version 2.0.** The fourth-moment trace defect is Lean-checked on Sierpiński simplex graphs of every dimension (Section 3.1); the quadratic root-shift law of the signed-flux programme is Lean-checked (Section 7.1); and a numerical study of the radion / Wilson-line system gives a negative result for a radiation sector (Section 8.1). Where earlier sections describe these points as open, these subsections supersede them.
 
 **Keywords:** spectral graph theory; trace moments; Sierpinski graphs; SU(2) connections; Fourier coefficients; modular arithmetic; CRT; Lean; spectral decimation; reproducible computation.
+
+## Programme overview
+
+The programme consists of four repositories by Evgeny Zaprudnov.
+
+| Part | Repository | Dissertation | Subject |
+|---|---|---|---|
+| I | [Evgeny-Theorem](https://github.com/RFT-SIRM/Evgeny-Theorem) | [DISSERTATION.md](https://github.com/RFT-SIRM/Evgeny-Theorem/blob/main/DISSERTATION.md) | SU(2)-connected operators on gaskets and simplices |
+| II | [Phi-Genesis](https://github.com/RFT-SIRM/Phi-Genesis) | [DISSERTATION.md](https://github.com/RFT-SIRM/Phi-Genesis/blob/main/DISSERTATION.md) | Least eigenvalue of signed and signless gasket Laplacians |
+| III | [RFT-Cosmology-Genesis](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis) | [DISSERTATION.md](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/blob/main/DISSERTATION.md) | A scalar spectral invariant and reduced cosmology models |
+| — | this repository | this document | Synthesis, pinned sources, claim ledger |
+
+### Part I. Trace defects
+
+For the non-commuting SU(2) operator H and its commuting control H_C on the level-m Sierpiński gasket, Lean proves for every m ≥ 1 and real θ
+
+```math
+\mathrm{Tr}\,H^4-\mathrm{Tr}\,H_{\mathrm C}^4
+=-16\,\bigl(3^{m-1}+1\bigr)\sin^2\left(\frac{\theta}{2}\right).
+```
+
+On the Sierpiński simplex graph SG_d(m), d ≥ 2, with axes X, Y, Z by cell index and the orientation of the cell vertex order, the defect is −16 (N_diff(d) − 1)(d + 1)^(m−1) sin²(θ/2) (Section 3.1). The two orientations differ, so at d = 2 the formulas agree only at m = 1. Higher even moments have all-level recurrences with the starting levels and external certificates recorded in Sections 4 to 6.
+
+### Part II. The lowest eigenvalue
+
+For the signless gasket Laplacian Q_N = D_N + A_N, and for the signed matrix conjugate to it, the least eigenvalue λ_N at every level N ≥ 6 is the unique root of an explicit characteristic in a rational interval [L, U] of width 2·10⁻³⁶. The sequence converges to λ_∞ in [L, U], and the increments δ_n satisfy
+
+```math
+\lim_{n\to\infty}\frac{\delta_{n+1}}{\delta_n^{2}}=-\frac{A_\infty}{2\,\lambda_\infty}.
+```
+
+### Part III. Invariant and cosmology
+
+The normalized invariant I_m(θ) is the fourth-moment defect divided by the dimension 3^(m+1) + 3. Lean proves
+
+```math
+I_m(\theta)-I_\infty(\theta)=-\frac{32}{9\,(3^m+1)}\sin^2\left(\frac{\theta}{2}\right),
+\qquad
+I_\infty(\theta)=-\frac{16}{9}\sin^2\left(\frac{\theta}{2}\right),
+```
+
+the bounds −8/3 ≤ I_m ≤ 0, and that the ansatz factor 1 + εI_m is positive at every level and angle exactly when ε < 3/8. The radion and Wilson-line study of 180 homogeneous trajectories finds no radiation-like phase without an external fluid (Section 8.1).
+
+### How the parts relate
+
+- Part III uses Part I: the invariant is defined from the Part I theorem, and the Lean project of Part III imports the Part I recurrences.
+- Part II does not use Part I or Part III. Its operators are signed and signless graph Laplacians, while those of Part I carry SU(2) connections.
+- This repository pins the revisions it summarizes; the Lean build pin is recorded in `references/SOURCE_REPOSITORIES.md`.
+
+**No bridge is claimed.** A result about one family of operators does not transfer to another without a proof. A bridge between Parts I and II would need a precise map that preserves a stated quantity. Part III contains no derivation of its coupling from a cosmological action.
+
+### Evidence categories
+
+| Category | Meaning in this programme |
+|---|---|
+| Lean-checked | A statement accepted by the Lean kernel for the repository's own definitions |
+| External exact certificate | Exact finite arithmetic reproducible with the repository code, not in the Lean kernel |
+| Numerical | A reproducible computation at finite parameters |
+| Not established | No derivation or proof available |
 
 ## 1. Scope and central conclusion
 
@@ -258,6 +319,14 @@ Fix the mechanism, exclusions, and predictions before examining held-out cases. 
 
 Start with a precise map preserving one clearly defined quantity. Only broaden the unification claim after the narrower statement has been proved and checked against counterexamples.
 
+### Priority 7: a radiation sector in the radion and Wilson-line system
+
+Derive a radiation sector from the five-dimensional action, with particle production, backreaction and thermalization. Tracked in [Issue #27](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/issues/27).
+
+### Priority 8: effective bounds in Part II
+
+Give an effective finite-index bound for the quadratic ratio of the least-eigenvalue increments, and a sharper enclosure or analytic description of the limit.
+
 ### Mathematical closure checklist
 
 The status of each higher moment must be stated with its own theorem range and evidence boundary:
@@ -274,6 +343,8 @@ The broader programme should be called unified only after a precise, proved brid
 The current milestone is neither merely a numerical fit nor a completed universal theory. It comprises the pinned Lean recurrence results for H4, H6/H8, and H10 within their stated ranges; exact external finite base-transition certificates for H6/H8; an exact source-reconstructed H10 level-five polynomial/Fourier coefficient obtained by modular computation and signed CRT; and numerical holdouts through level 7 at finite angles. These components provide different forms of evidence and must remain distinct.
 
 The modular/CRT calculations certify their stated finite-level coefficients under explicit arithmetic and norm bounds. The new H10 engine independently rebuilds the level-five and level-six operator traces from the pinned source definitions and recovers the exact integer coefficient expansion using a CRT modulus larger than twice the coefficient bound. This closes the finite H10 coefficient derivation as an exact external certificate, but not as a Lean-kernel theorem. The H6/H8 finite base-transition identities likewise remain external certificates. The structural explanation of path-class cancellation and the separate cross-model questions remain open.
+
+The programme as a whole has three exact parts and one negative result. The fourth-moment identity holds on the gasket and on simplices of every dimension; the lowest eigenvalue of the signed gasket Laplacians converges and its increments are quadratic; the normalized invariant and the positivity condition of its coupling are theorems. No bridge between the operator families is proved, the coupling has no derivation, and the study of a radiation sector is negative. The detailed record of Part I continues below.
 
 The next steps are to formalize the H6/H8 finite base-transition certificates in Lean where feasible, extend the H6 path-class analysis, and continue the independent signed-flux questions. The signed-flux questions should remain separate until their exceptional cases are resolved and a precise bridge is proved. A defensible scientific record states both what has been established and what remains unknown.
 
@@ -319,6 +390,10 @@ This checks repository structure and provenance references, not mathematical val
 | Fourth-moment trace defect on Sierpiński simplex graphs, d >= 2 | LEAN-CHECKED | Specified orientation and axes; model agreement with the Python builder is tested only |
 | Quadratic root-shift law of the selected signed-flux roots | LEAN-CHECKED | Limit only; no effective finite-index error bound |
 | Radiation-like phase from radion / Wilson-line zero modes | Not established | Negative finite-grid numerical result |
+| Least eigenvalue of the gasket Laplacians converges, with an exact rational enclosure | LEAN-CHECKED | Levels N >= 6; the decimal expansion is numerical only |
+| Eigenvalues of the signed gasket matrix are at least 1 at every level | LEAN-CHECKED | Signed matrix of Part II only |
+| The normalized invariant satisfies -8/3 <= I_m <= 0 | LEAN-CHECKED | Defined scalar formula only |
+| The coupling factor 1 + eps I_m is positive for all m, theta exactly when eps < 3/8 | LEAN-CHECKED | Ansatz; no physical derivation of eps |
 | Structural explanation of 1→2 exception | Open | Correction is certified; recursive cause is not derived |
 | Complete Gate A exceptional-value criterion | Open / not established | Existing diagnostic does not close all cases |
 | Predictive mass-index law | Not established | Needs a derived mechanism and prospective held-out tests |
@@ -335,4 +410,12 @@ This checks repository structure and provenance references, not mathematical val
 7. Claims and evidence ledger: https://github.com/RFT-SIRM/Evgeny-s-Theory-of-Everything/blob/main/CLAIMS_AND_EVIDENCE.md
 8. Reproducibility protocol: https://github.com/RFT-SIRM/Evgeny-s-Theory-of-Everything/blob/main/computational/REPRODUCIBILITY.md
 
+9. Evgeny-Theorem dissertation, Part I: https://github.com/RFT-SIRM/Evgeny-Theorem/blob/main/DISSERTATION.md (revision 7763e61)
+10. Phi-Genesis dissertation, Part II: https://github.com/RFT-SIRM/Phi-Genesis/blob/main/DISSERTATION.md (revision 631e5e3)
+11. RFT-Cosmology-Genesis dissertation, Part III: https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/blob/main/DISSERTATION.md (revision 4684f2f)
+
 The Git history and machine-readable artifacts form part of the provenance record. Readers should record the exact commit SHA associated with any reproduced result.
+
+## Use of AI tools
+
+The research was carried out within the author’s RFT–SIRM framework. General-purpose large language model assistants were used during development as aids for writing code, for proof engineering in Lean, and for drafting and editing text. The validity of every Lean proof is checked by the Lean kernel; the author reviewed the results and takes full responsibility for the content of this document.

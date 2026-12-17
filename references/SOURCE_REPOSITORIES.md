@@ -38,6 +38,8 @@ Boundary: this result proves the limit and exact finite-level remainder for the 
 
 Radion / Wilson-line numerical study: [RFT-Cosmology-Genesis @ f70cd8a](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/commit/f70cd8a1104262fac74bba8ccb20fd9e5595e6b5), [closing report](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/blob/f70cd8a1104262fac74bba8ccb20fd9e5595e6b5/research/ISSUE11_CLOSING_REPORT_2026-12-17.md). Negative result for a radiation sector; open work in [Issue #27](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/issues/27).
 
+Dissertations of the three parts (17 December 2026): [Evgeny-Theorem @ 7763e61](https://github.com/RFT-SIRM/Evgeny-Theorem/commit/7763e6101351876400d062036f69cc4bc56f0a07), [Phi-Genesis @ 631e5e3](https://github.com/RFT-SIRM/Phi-Genesis/commit/631e5e31bda90428e185613010bf56de61845486), [RFT-Cosmology-Genesis @ 4684f2f](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/commit/4684f2f0e8ca5800997573327ab52f6d3f907f72). These are documentation revisions; the Lean build pin is unchanged.
+
 ## Provenance requirements
 
 For every imported result, record the source path and URL, exact source commit, theorem names and assumptions, whether it was copied or rechecked, successful CI evidence, and any difference between source and synthesis statements. Do not claim independent reproduction merely because a theorem or file appears in a source repository.
