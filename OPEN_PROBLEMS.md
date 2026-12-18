@@ -69,3 +69,7 @@ The trace-word reduction for H12 is now closed conditionally on the source gluin
 A finite, classical numerical study of the homogeneous radion / Wilson-line system gives a **negative result**: without an external fluid, the tested initial data give no radiation-like phase. Of 180 trajectories, 168 turn into contraction and the 12 symmetric ones keep expanding for the whole budget of 8 e-folds ([closing report](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/blob/f70cd8a1104262fac74bba8ccb20fd9e5595e6b5/research/ISSUE11_CLOSING_REPORT_2026-12-17.md)). This is not a Lean theorem, not a proof of global behaviour and not an observational statement. A radiation sector derived from the five-dimensional action remains open ([Issue #27](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/issues/27)).
 
 Open: particle production with backreaction, thermalization, metric-coupled perturbations, and behaviour beyond the contraction cutoff.
+
+## OP-10 — Structure of the effective action of the field on the gasket
+
+Prove, for every level, that each triangle of the gasket graph carries exactly one flux edge; prove the level recurrence of the trace defects for orders 5 and 7; prove the closed forms of the normalized limits for orders 5 to 8 and explain the term odd in sin(θ/2). Tracked in General-Field-Theory, problems FT-1, FT-2, FT-3 and FT-7.

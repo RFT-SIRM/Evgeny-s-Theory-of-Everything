@@ -6,12 +6,12 @@
 
 **Author:** Evgeny Zaprudnov  
 **Research group:** RFT-SIRM  
-**Version:** 3.0 (2.0: 17 December 2026; 1.0: 15 October 2026)  
-**Date:** 17 December 2026
+**Version:** 3.1 (3.0 and 2.0: 17 December 2026; 1.0: 15 October 2026)  
+**Date:** 18 December 2026
 
 ## Abstract
 
-This dissertation is the synthesis of three research parts on recursively defined graph operators and their uses, each maintained in its own repository with its own dissertation. Part I (Evgeny-Theorem) proves, in Lean 4, an exact fourth-moment trace defect for SU(2)-connected operators on the Sierpiński gasket and on Sierpiński simplices of every dimension, together with all-level recurrences for higher moments within stated ranges. Part II (Phi-Genesis) proves that the least eigenvalues of the signed and signless gasket Laplacians converge, with an exact rational enclosure of the limit and an exact quadratic law for the increments. Part III (RFT-Cosmology-Genesis) proves the exact remainder, limit and bounds of the normalized fourth-moment invariant, defines a phenomenological photon-sector coupling whose positivity condition is a theorem, and reports a negative numerical result for a radiation sector in a radion and Wilson-line system. The parts use different operators. No bridge between them is proved, and no physical theory is claimed. The sections after the programme overview are the detailed record of Part I as it stood in this archive, with the later additions marked.
+This dissertation is the synthesis of three research parts on recursively defined graph operators and their uses, each maintained in its own repository with its own dissertation. Part I (Evgeny-Theorem) proves, in Lean 4, an exact fourth-moment trace defect for SU(2)-connected operators on the Sierpiński gasket and on Sierpiński simplices of every dimension, together with all-level recurrences for higher moments within stated ranges. Part II (Phi-Genesis) proves that the least eigenvalues of the signed and signless gasket Laplacians converge, with an exact rational enclosure of the limit and an exact quadratic law for the increments. Part III (RFT-Cosmology-Genesis) proves the exact remainder, limit and bounds of the normalized fourth-moment invariant, defines a phenomenological photon-sector coupling whose positivity condition is a theorem, and reports a negative numerical result for a radiation sector in a radion and Wilson-line system. Part IV (General-Field-Theory) is at the foundation stage: it defines the effective action of a charged two-component field on the Part I graphs and records, with explicit statuses, the structure of its expansion. The parts use different operators. No bridge between them is proved, and no physical theory is claimed. The sections after the programme overview are the detailed record of Part I as it stood in this archive, with the later additions marked.
 
 This dissertation consolidates a research programme concerning trace defects of recursively constructed graph operators, focusing on Sierpinski-gasket approximations, SU(2)-connected operators, higher even trace moments, and a separate programme on signed Z2-flux Laplacians and spectral decimation. It distinguishes Lean-checked all-level recurrences within their stated ranges, exact external finite-level coefficient certificates, and numerical holdouts. It keeps these evidence categories separate and records the remaining formalization and structural questions.
 
@@ -29,13 +29,14 @@ The pinned Lean build also proves the H12 all-angle recurrence and affine closed
 
 ## Programme overview
 
-The programme consists of four repositories by Evgeny Zaprudnov.
+The programme consists of five repositories by Evgeny Zaprudnov.
 
 | Part | Repository | Dissertation | Subject |
 |---|---|---|---|
 | I | [Evgeny-Theorem](https://github.com/RFT-SIRM/Evgeny-Theorem) | [DISSERTATION.md](https://github.com/RFT-SIRM/Evgeny-Theorem/blob/main/DISSERTATION.md) | SU(2)-connected operators on gaskets and simplices |
 | II | [Phi-Genesis](https://github.com/RFT-SIRM/Phi-Genesis) | [DISSERTATION.md](https://github.com/RFT-SIRM/Phi-Genesis/blob/main/DISSERTATION.md) | Least eigenvalue of signed and signless gasket Laplacians |
 | III | [RFT-Cosmology-Genesis](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis) | [DISSERTATION.md](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/blob/main/DISSERTATION.md) | A scalar spectral invariant and reduced cosmology models |
+| IV | [General-Field-Theory](https://github.com/RFT-SIRM/General-Field-Theory) | README and documents of the repository | Effective action of a field on the Part I graphs (foundation stage) |
 | — | this repository | this document | Synthesis, pinned sources, claim ledger |
 
 ### Part I. Trace defects
@@ -69,9 +70,30 @@ I_\infty(\theta)=-\frac{16}{9}\sin^2\left(\frac{\theta}{2}\right),
 
 the bounds −8/3 ≤ I_m ≤ 0, and that the ansatz factor 1 + εI_m is positive at every level and angle exactly when ε < 3/8. The radion and Wilson-line study of 180 homogeneous trajectories finds no radiation-like phase without an external fluid (Section 8.1).
 
+### Part IV. Field theory (foundation stage)
+
+[General-Field-Theory](https://github.com/RFT-SIRM/General-Field-Theory) reads the Part I operator H = D − A as the kernel of a Gaussian action for a two-component complex field on the gasket graph. With a mass μ above the norm bound, the effective action is log det(H + μ), and its dependence on the connection is a series in the trace defects Δ_k = Tr H^k − Tr H_C^k:
+
+```math
+\Gamma_m-\Gamma_m^{\mathrm C}=\sum_{k\ge4}\frac{(-1)^{k+1}}{k\,\mu^{k}}\,\Delta_k .
+```
+
+The statuses are as follows.
+
+| Statement | Status |
+|---|---|
+| Δ₁ = Δ₂ = 0 for any two unitary connections on any simple graph; Δ₃ reduces to triangle holonomies | Proved in Part IV |
+| Δ₃ = 0 on the gasket (every triangle carries exactly one flux edge) | Exhaustive check for m ≤ 6; all levels open |
+| Δ₄ = −16 (3^(m−1) + 1) sin²(θ/2) | Imported (Lean-checked, Part I) |
+| Δ_k < 0 for k = 5, …, 10; Δ_k(m + 1) = 3Δ_k(m) + C_k for k = 4, …, 8 | Numerical; k = 5, 7 are new observations |
+| Closed forms of the normalized limits for k = 4, …, 8, with a term odd in sin(θ/2) from k = 7 | Numerical, checked at independent angles; no proof |
+
+Part IV imports the definitions of Part I and the normalized limits of Part III, and records no result of its own that has a Lean proof.
+
 ### How the parts relate
 
 - Part III uses Part I: the invariant is defined from the Part I theorem, and the Lean project of Part III imports the Part I recurrences.
+- Part IV uses the operators of Part I and the normalized moment limits of Part III.
 - Part II does not use Part I or Part III. Its operators are signed and signless graph Laplacians, while those of Part I carry SU(2) connections.
 - This repository pins the revisions it summarizes; the Lean build pin is recorded in `references/SOURCE_REPOSITORIES.md`.
 

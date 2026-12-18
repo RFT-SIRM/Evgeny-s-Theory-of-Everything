@@ -17,6 +17,8 @@ The canonical, commit-pinned detail is in [CURRENT_EVIDENCE.md](CURRENT_EVIDENCE
 | SU(2) fourth-moment trace defect on Sierpiński simplex graphs, d ≥ 2 | **LEAN-CHECKED** for every m ≥ 1 and real theta | `trace_defect_sg_xyz_of_axes`; specified orientation and axis choice; agreement of the coordinate model with the Python builder is tested only. | None for the stated theorem. |
 | Phi-Genesis quadratic root-shift law | **LEAN-CHECKED** for the selected A1 roots, levels 6+n | `schurBootstrapA1AtLevel_rootSequence_quadratic_shift_tendsto`. | Effective finite-index error bound. |
 | Radiation-like phase from the radion / Wilson-line zero modes | **NOT ESTABLISHED** (negative numerical result) | Finite grid, homogeneous classical system, finite integration range. | Derive a radiation sector from the action. |
+| Trace defects of orders 1 and 2 vanish for any two unitary connections on a simple graph | EXACT (proved in General-Field-Theory) | Order 3 reduces to triangle holonomies; vanishing on the gasket verified for m <= 6 |
+| Closed forms of the normalized defect limits for orders 4 to 8, with a term odd in sin(theta/2) from order 7 | NUMERICAL | Reconstructed from fits and checked at independent angles; no proof |
 
 ## Status vocabulary
 

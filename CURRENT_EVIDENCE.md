@@ -133,3 +133,9 @@ $$
 Source: [RFT-Cosmology-Genesis @ f70cd8a](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/commit/f70cd8a1104262fac74bba8ccb20fd9e5595e6b5).
 
 A finite, classical numerical study of the homogeneous radion / Wilson-line system gives a **negative result**: without an external fluid, the tested initial data give no radiation-like phase. Of 180 trajectories, 168 turn into contraction and the 12 symmetric ones keep expanding for the whole budget of 8 e-folds ([closing report](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/blob/f70cd8a1104262fac74bba8ccb20fd9e5595e6b5/research/ISSUE11_CLOSING_REPORT_2026-12-17.md)). This is not a Lean theorem, not a proof of global behaviour and not an observational statement. A radiation sector derived from the five-dimensional action remains open ([Issue #27](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/issues/27)).
+
+## 13. Field theory on the programme's graphs (18 December 2026)
+
+Source: [General-Field-Theory @ 478811c](https://github.com/RFT-SIRM/General-Field-Theory/commit/478811caca6ab4c4cd591969a7db373c351726a9). The repository is at the foundation stage.
+
+For the Part I operator H = D − A, with D the degree matrix and unit-norm edge matrices, H is positive semidefinite, and for a mass μ above the norm bound the effective action log det(H + μ) differs between the non-commuting connection and its control by a series in the trace defects Δ_k. Δ₁ = Δ₂ = 0 is proved for every graph; Δ₃ reduces to triangle holonomies, and vanishes on the gasket for m ≤ 6. Numerically the defects of orders 5 to 10 are nonzero and negative, orders 4 to 8 satisfy a level recurrence Δ(m + 1) = 3Δ(m) + C, and the normalized limits have closed forms that contain a term odd in sin(θ/2) from order 7. These numerical statements have no proof here; the recurrence and the closed forms for orders 5 and 7 are new observations.
