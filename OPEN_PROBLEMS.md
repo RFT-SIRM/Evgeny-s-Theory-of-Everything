@@ -72,4 +72,4 @@ Open: particle production with backreaction, thermalization, metric-coupled pert
 
 ## OP-10 — Structure of the effective action of the field on the gasket
 
-Prove, for every level, that each triangle of the gasket graph carries exactly one flux edge; prove the level recurrence of the trace defects for orders 5 and 7; prove the closed forms of the normalized limits for orders 5 to 8 and explain the term odd in sin(θ/2). Tracked in General-Field-Theory, problems FT-1, FT-2, FT-3 and FT-7.
+Solved in General-Field-Theory: every triangle of the gasket graph carries exactly one flux edge; the level recurrence of the trace defects holds for every order; the closed forms of the normalized limits are exact for orders 4 to 12. Open: a derivation that explains the closed forms (for example an exact count of cycles by length, flux-edge content and axis sequence), the closed forms and the sharp starting levels for orders above 12, an explanation of the term odd in sin(theta/2) that first appears at order 7, the value of the sum of the series, and the behaviour for small mass. Tracked in General-Field-Theory, problems FT-2, FT-3, FT-4 and FT-7.
