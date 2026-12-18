@@ -43,3 +43,8 @@ This repository is maintained as a carefully sourced research synthesis, not as 
 - The radion / Wilson-line study is closed with a negative numerical result; a radiation sector remains open ([Issue #27](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/issues/27)).
 
 No bridge between the operator families and no physical theory of everything is claimed.
+
+## Update, 18 December 2026
+
+- A fifth repository, General-Field-Theory, records the foundation of a field theory on the programme's graphs. It contains proved elementary statements about the low-order trace defects and numerical results with closed forms for the normalized limits up to order 8, with explicit statuses and no Lean proofs.
+- No bridge between the operator families and no physical field theory is claimed.
