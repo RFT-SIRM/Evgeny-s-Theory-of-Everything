@@ -6,7 +6,7 @@ Initial versioned archival snapshot of the RFT-SIRM research synthesis and evide
 
 ## Unreleased — 2026-12-19
 
-- Updated the field theory records to General-Field-Theory 21d9dd3: the vanishing of the order-3 defect at every level, the level recurrence for every order, and the exact closed forms of the normalized limits for orders 4 to 12. Dissertation version 3.2 (Part IV), the claim rows, section 13 of CURRENT_EVIDENCE.md, OP-10 and the source pin.
+- Updated the field theory records to General-Field-Theory c5d4fea: the vanishing of the order-3 defect at every level, the level recurrence for every order, the exact closed forms of the normalized limits for orders 4 to 15 and the negativity of the defects of these orders. Dissertation version 3.3 (Part IV), the claim rows, section 13 of CURRENT_EVIDENCE.md, OP-10 and the source pin.
 
 ## Unreleased — 2026-12-18
 

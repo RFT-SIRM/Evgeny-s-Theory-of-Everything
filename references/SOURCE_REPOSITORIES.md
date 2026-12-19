@@ -36,7 +36,7 @@ Formal result: PR #3 merged on 16 October 2026. Lean theorem rftInvariant_tendst
 
 Boundary: this result proves the limit and exact finite-level remainder for the defined scalar formula only. It does not establish an observational fit, physical cosmological interaction, or bridge to either operator family above.
 
-Field theory on the programme graphs (foundation stage): [General-Field-Theory @ 21d9dd3](https://github.com/RFT-SIRM/General-Field-Theory/commit/21d9dd346f6e7b33a688ab030cd02ecfc1faa452).
+Field theory on the programme graphs (foundation stage): [General-Field-Theory @ c5d4fea](https://github.com/RFT-SIRM/General-Field-Theory/commit/c5d4fea3ac00242508b7306925393229890d072b).
 
 Radion / Wilson-line numerical study: [RFT-Cosmology-Genesis @ f70cd8a](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/commit/f70cd8a1104262fac74bba8ccb20fd9e5595e6b5), [closing report](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/blob/f70cd8a1104262fac74bba8ccb20fd9e5595e6b5/research/ISSUE11_CLOSING_REPORT_2026-12-17.md). Negative result for a radiation sector; open work in [Issue #27](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/issues/27).
 
