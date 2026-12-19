@@ -10,21 +10,21 @@ Lean build pin (since 17 December 2026): [Evgeny-Theorem @ f3f0442](https://gith
 Current evidence boundary:
 - H4 all-angle closed formula is Lean-checked for every m ≥ 1.
 - H6 and H8 recurrences/affine forms are Lean-checked from m ≥ 3; finite 2→3 bridges are exact polynomial certificates outside Lean's kernel.
-- H10 radius-four transport through degree nine and unconditional affine recurrence/form are Lean-checked for m ≥ 4/m ≥ 5; the level-five residual remains a trace expression.
-- Successful source Lean build [run 42481191661](https://github.com/RFT-SIRM/Evgeny-Theorem/actions/runs/42481191661) is on a7b732a; the 14 later commits to the pinned revision changed documentation/HTML only.
+- H10 radius-four transport through degree nine and the unconditional recurrence/form are Lean-checked for m ≥ 4/m ≥ 5. The Lean declaration retains the level-five residual as a trace expression; this synthesis archive separately records an exact source-reconstructed external CRT coefficient certificate, not a Lean-kernel coefficient theorem.
+- Successful Lean build on the source pin [f3f0442](https://github.com/RFT-SIRM/Evgeny-Theorem/commit/f3f0442c2070d938d72a7487260d1a50784ab687): [Lean formalization run 49933490896](https://github.com/RFT-SIRM/Evgeny-Theorem/actions/runs/49933490896) and [Tests run 49933490501](https://github.com/RFT-SIRM/Evgeny-Theorem/actions/runs/49933490501).
 - H6 finite-bridge formalization is discussed in [PR #11](https://github.com/RFT-SIRM/Evgeny-Theorem/pull/11); do not conflate an exact external certificate with a Lean proof.
 
 ## 2. Signed-Z2-flux spectral decimation
 
 URL: [RFT-SIRM/Phi-Genesis](https://github.com/RFT-SIRM/Phi-Genesis)  
-Pinned revision: [a80cc8a08ce68bb945d0867fbdfcbea74a20c20f](https://github.com/RFT-SIRM/Phi-Genesis/commit/a80cc8a08ce68bb945d0867fbdfcbea74a20c20f)
+Pinned revision for the least-eigenvalue identification, convergence and quadratic root-shift results: [Phi-Genesis @ 4f4226e](https://github.com/RFT-SIRM/Phi-Genesis/commit/4f4226e9eb967bf6e95381c049f10ce1f65d0a7d)
 
 Current evidence boundary:
 - Schur corner-response and matrix-to-Schur bridge are recorded in merged PRs #21–#26.
 - Strict pivot positivity in the bootstrap window was merged in PR #27.
 - Shifted quadratic-form interval/nonnegativity results for levels at least 6 were merged in PR #28.
 - A1-root uniqueness and convergence of selected roots as Rayleigh minima of the shifted quadratic form were merged in PR #29.
-- Later work proves the least-eigenvalue identification and the quadratic root-shift limit; current source: [Phi-Genesis @ 4f4226e](https://github.com/RFT-SIRM/Phi-Genesis/commit/4f4226e9eb967bf6e95381c049f10ce1f65d0a7d). Cases below level 6 remain outside these statements.
+- The pinned revision contains the least-eigenvalue identification, convergence and quadratic root-shift limit. Cases below level 6 remain outside these statements.
 - Gate A's full exceptional-set criterion remains open; the mass-index fit is not an established predictive law.
 
 ## 3. Exact scalar-invariant limit
@@ -36,11 +36,17 @@ Formal result: PR #3 merged on 16 October 2026. Lean theorem rftInvariant_tendst
 
 Boundary: this result proves the limit and exact finite-level remainder for the defined scalar formula only. It does not establish an observational fit, physical cosmological interaction, or bridge to either operator family above.
 
-Field theory on the programme graphs (foundation stage): [General-Field-Theory @ 40fe4fe](https://github.com/RFT-SIRM/General-Field-Theory/commit/40fe4fe048e0a4a552f8d412499c9464f58def3b).
-
 Radion / Wilson-line numerical study: [RFT-Cosmology-Genesis @ f70cd8a](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/commit/f70cd8a1104262fac74bba8ccb20fd9e5595e6b5), [closing report](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/blob/f70cd8a1104262fac74bba8ccb20fd9e5595e6b5/research/ISSUE11_CLOSING_REPORT_2026-12-17.md). Negative result for a radiation sector; open work in [Issue #27](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/issues/27).
 
-Dissertations of the three parts (17 December 2026): [Evgeny-Theorem @ 7763e61](https://github.com/RFT-SIRM/Evgeny-Theorem/commit/7763e6101351876400d062036f69cc4bc56f0a07), [Phi-Genesis @ 631e5e3](https://github.com/RFT-SIRM/Phi-Genesis/commit/631e5e31bda90428e185613010bf56de61845486), [RFT-Cosmology-Genesis @ 4684f2f](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/commit/4684f2f0e8ca5800997573327ab52f6d3f907f72). These are documentation revisions; the Lean build pin is unchanged.
+Dissertations of the four research parts: [Evgeny-Theorem @ 7763e61](https://github.com/RFT-SIRM/Evgeny-Theorem/commit/7763e6101351876400d062036f69cc4bc56f0a07), [Phi-Genesis @ 631e5e3](https://github.com/RFT-SIRM/Phi-Genesis/commit/631e5e31bda90428e185613010bf56de61845486), [RFT-Cosmology-Genesis @ 2c56fd1](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/commit/2c56fd1dc17b2f9da62e8eb46bc3683eecd09f09). [General-Field-Theory @ 8e683fd](https://github.com/RFT-SIRM/General-Field-Theory/commit/8e683fd4ab9c6dd38b7e4307df8e30e9e11046f8). These are the current dissertation revisions; the Lean build pins for the first three projects are recorded separately above, and the Part IV results are not Lean-checked.
+
+## 4. Written field-theory results
+
+URL: [RFT-SIRM/General-Field-Theory](https://github.com/RFT-SIRM/General-Field-Theory)  
+Mathematical source snapshot: [40fe4fe048e0a4a552f8d412499c9464f58def3b](https://github.com/RFT-SIRM/General-Field-Theory/commit/40fe4fe048e0a4a552f8d412499c9464f58def3b)  
+Current status-documentation revision: [8e683fd4ab9c6dd38b7e4307df8e30e9e11046f8](https://github.com/RFT-SIRM/General-Field-Theory/commit/8e683fd4ab9c6dd38b7e4307df8e30e9e11046f8)
+
+Boundary: Part IV consists of written proofs and exact external finite certificates, not Lean-kernel proofs. The mathematical source snapshot covers the low-order defect identities, the all-order level recurrence, and exact data/certificates for closed forms and negativity at orders 4 to 20. The later documentation commit changes citation metadata, README and roadmap only; the underlying mathematical proof and certificate files are unchanged.
 
 ## Provenance requirements
 
