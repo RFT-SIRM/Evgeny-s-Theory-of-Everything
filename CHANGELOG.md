@@ -4,6 +4,10 @@
 
 Initial versioned archival snapshot of the RFT-SIRM research synthesis and evidence archive. The release preserves the dissertation, claim ledger, current evidence snapshot, pinned source revisions, exact external certificates, machine-readable outputs, and reproducibility materials at the release commit. Its scientific scope and remaining limitations are stated in CURRENT_EVIDENCE.md and DISSERTATION.md. The title denotes a research programme, not a completed universal physical theory.
 
+## Unreleased — 2026-12-19
+
+- Updated the field theory records to General-Field-Theory 21d9dd3: the vanishing of the order-3 defect at every level, the level recurrence for every order, and the exact closed forms of the normalized limits for orders 4 to 12. Dissertation version 3.2 (Part IV), the claim rows, section 13 of CURRENT_EVIDENCE.md, OP-10 and the source pin.
+
 ## Unreleased — 2026-12-18
 
 - Recorded the foundation-stage repository General-Field-Theory: Part IV in the dissertation (version 3.1), two claim rows, section 13 of CURRENT_EVIDENCE.md, OP-10 and the source pin.
