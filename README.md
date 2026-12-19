@@ -30,9 +30,11 @@ The standalone research dissertation by **Evgeny Zaprudnov** consolidates the pr
 
 ## Current milestone
 
-The current milestone is a reproducible synthesis of Lean-checked H4; H6/H8 recurrences with exact external finite base-transition certificates; the unconditional H10 recurrence and affine form; the H12 recurrence and affine form from level 3 (Lean-checked in the pinned upstream build, with an exact external certificate for its explicit polynomial); the signed-Z2 least-eigenvalue identification and convergence theorem for the explicitly defined internal graph matrices; and the exact limit of a separate scalar invariant. The source pins, theorem ranges, and proof boundaries are recorded in [CURRENT_EVIDENCE.md](CURRENT_EVIDENCE.md).
+The current milestone is a reproducible synthesis of Lean-checked H4; H6/H8 recurrences with exact external finite base-transition certificates; the unconditional H10 recurrence and affine form; the H12 recurrence and affine form from level 3 (Lean-checked in the pinned upstream build, with an exact external certificate for its explicit polynomial); the signed-Z2 least-eigenvalue identification and convergence theorem for the explicitly defined internal graph matrices; and the exact limit of a separate scalar invariant. The source pins, theorem ranges, and proof boundaries are recorded in [CURRENT_EVIDENCE.md](CURRENT_EVIDENCE.md). The separate written-proof field-theory results and exact finite certificates for orders 4 to 20 are summarized below; they are not Lean-checked.
 
 **Added 17 December 2026:** the fourth-moment theorem on Sierpiński simplex graphs of every dimension, the Lean proof of the Phi-Genesis quadratic root-shift law, and a negative result for a radiation sector in the radion / Wilson-line study. Details: [CURRENT_EVIDENCE.md](CURRENT_EVIDENCE.md), sections 10 to 12.
+
+**Added 19 December 2026:** Part IV, [General-Field-Theory](https://github.com/RFT-SIRM/General-Field-Theory), now has written proofs of the low-order trace-defect identities and the all-order level recurrence, plus exact external certificates for normalized closed forms and negativity for orders 4 to 20. These are not Lean proofs; results beyond order 20 and a structural explanation remain open. See section 13 of [CURRENT_EVIDENCE.md](CURRENT_EVIDENCE.md).
 
 ### Higher-moment holdouts
 
@@ -94,6 +96,10 @@ A finite, classical numerical study of the homogeneous radion / Wilson-line syst
 ### Exact scalar-invariant limit theorem
 
 A related, separately sourced result is the exact limit and finite-level remainder of a defined scalar invariant. Its theorem statement, algebraic derivation, Lean source, provenance, and evidence boundary are recorded in [the exact invariant limit theorem dossier](theorems/exact_invariant_limit.md). The machine-checked proof is maintained in [RFT-Cosmology-Genesis](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis), where [PR #3](https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/pull/3) was merged and the post-merge Lean build passed. This theorem concerns the stated scalar formula; it does not establish a physical cosmological law or a bridge between the other operator models in this archive.
+
+### Field theory on the programme's graphs
+
+Source: [General-Field-Theory](https://github.com/RFT-SIRM/General-Field-Theory), pinned in [the source provenance record](references/SOURCE_REPOSITORIES.md). For the specified gasket flux placement, written proofs show that the first three trace defects vanish and that every order satisfies a level recurrence from its stated starting level. Exact external finite certificates give the sharp starting levels, recurrence constants, normalized closed forms and negativity for orders 4 to 20. These results are supported by written proofs and exact computations, not by Lean-kernel proofs. Closed forms and sign results for orders 21 and above, an explanation of the coefficients, and any physical interpretation remain open.
 
 ## Evidence labels
 
