@@ -51,5 +51,5 @@ No bridge between the operator families and no physical theory of everything is 
 
 ## Update, 19 December 2026
 
-- General-Field-Theory now contains written proofs that every triangle of the gasket graph has exactly one flux edge (so the order-3 defect vanishes at every level) and that the trace defects of every order satisfy a level recurrence, together with exact finite certificates for the sharp starting levels, the constants and the closed forms of the normalized limits for orders 4 to 15, and that the defects of these orders are negative. These are not Lean proofs.
+- General-Field-Theory now contains written proofs that every triangle of the gasket graph has exactly one flux edge (so the order-3 defect vanishes at every level) and that the trace defects of every order satisfy a level recurrence, together with exact finite certificates for the sharp starting levels, the constants and the closed forms of the normalized limits for orders 4 to 20, and that the defects of these orders are negative. These are not Lean proofs.
 - No bridge between the operator families and no physical field theory is claimed.
