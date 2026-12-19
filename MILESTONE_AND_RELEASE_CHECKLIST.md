@@ -2,7 +2,7 @@
 
 ## Current milestone: reproducible synthesis with explicit evidence boundaries
 
-**Status as of 17 December 2026.** This repository is a versioned research synthesis and reproducibility archive. It records results from several distinct source projects; it does not claim that their operators are equivalent or that a completed universal physical theory has been established.
+**Status as of 19 December 2026.** This repository is a versioned research synthesis and reproducibility archive. It records results from several distinct source projects; it does not claim that their operators are equivalent or that a completed universal physical theory has been established.
 
 ## Established and verified
 
@@ -16,6 +16,7 @@
 - [x] Phi-Genesis least-eigenvalue identification, convergence, and quadratic root-shift limit for the specified internal signed-flux graph matrices, Lean-checked.
 - [x] Exact limit and finite-level remainder theorem for the separately defined scalar invariant, Lean-checked in RFT-Cosmology-Genesis.
 - [x] Negative numerical result recorded for the tested homogeneous radion / Wilson-line system: no radiation-like phase was obtained in the finite tested run. This is not a theorem about all initial data or a global physical no-go result.
+- [x] Part IV (General-Field-Theory): written proofs of the low-order trace-defect identities and the all-order level recurrence; exact external finite certificates for sharp starting levels, normalized closed forms and negativity for orders 4 to 20. These are not Lean-kernel proofs.
 - [x] Numerical holdouts, sparse-trace checks, exact finite certificates, machine-readable outputs, and reproduction instructions retained with explicit evidence boundaries.
 
 ## Remaining mathematical work
@@ -30,20 +31,22 @@
 - [ ] Prove a precise bridge between the SU(2)-connected and signed-Z2-flux operator families, if such a bridge exists.
 - [ ] Derive a radiation sector from the relevant action, if the physical model supports one.
 - [ ] Establish any predictive mass-index mechanism from a derived rule and prospective held-out tests.
+- [ ] Extend the General-Field-Theory closed-form and negativity certificates beyond order 20; explain the coefficient structure and starting-level jumps.
 
 ## Pinned source revisions
 
 - **Evgeny-Theorem:** Lean build pin `f3f0442c2070d938d72a7487260d1a50784ab687`. The exact finite certificates use the graph/operator definitions pinned at `4ccfae17ae8d1ed8c9f1c1488ecec87fe9c97d9f`; the six operator-definition files are unchanged at the later Lean build pin.
 - **Phi-Genesis:** `4f4226e9eb967bf6e95381c049f10ce1f65d0a7d` for the least-eigenvalue and quadratic root-shift results.
 - **RFT-Cosmology-Genesis:** `2a7782a8a56181313808019202089f167cf09cc2` for the exact scalar-invariant theorem and `f70cd8a1104262fac74bba8ccb20fd9e5595e6b5` for the radion / Wilson-line numerical study.
+- **General-Field-Theory:** mathematical source snapshot `40fe4fe048e0a4a552f8d412499c9464f58def3b`; current status documentation `8e683fd4ab9c6dd38b7e4307df8e30e9e11046f8`. The intervening upstream commit changes citation metadata and status documentation only; Part IV is not Lean-checked.
 
 The canonical theorem statements, source links, build provenance, and evidence boundaries are maintained in [CURRENT_EVIDENCE.md](CURRENT_EVIDENCE.md) and [references/SOURCE_REPOSITORIES.md](references/SOURCE_REPOSITORIES.md).
 
 ## Release gate
 
-A public release must be created from a commit for which the documentation/reference audit, exact modular-certificate workflow, and pinned Lean build have all completed successfully. The release description must identify this as a research synthesis and evidence archive, not as a completed universal Theory of Everything. It must preserve the distinction between Lean-kernel proofs, exact external certificates, and finite numerical evidence.
+The initial versioned archive `v1.0.0` was published on 17 December 2026. That tag remains the immutable archival snapshot; changes merged to `main` after the tag are not part of the `v1.0.0` release.
 
-The initial versioned archive is intended to use the tag `v1.0.0`. Do not create the tag until the release-candidate commit has passed the required workflows. For Zenodo, retain the repository's `CITATION.cff` as the single source of citation metadata; do not add a competing `.zenodo.json` unless Zenodo-specific metadata later makes it necessary.
+For any subsequent release, use a release-candidate commit for which the documentation/reference audit, exact modular-certificate workflow, and pinned Lean build have all completed successfully. The release description must identify this as a research synthesis and evidence archive, not as a completed universal Theory of Everything, and must preserve the distinction between Lean-kernel proofs, exact external certificates, and finite numerical evidence. When preparing the next version, update the version and release date in `CITATION.cff` together with the matching Git tag. For Zenodo, retain `CITATION.cff` as the single source of citation metadata; do not add a competing `.zenodo.json` unless Zenodo-specific metadata later makes it necessary.
 
 ## License and provenance boundary
 
