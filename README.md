@@ -1,6 +1,24 @@
-# Evgeny's Theory of Everything
+<h1 align="center">Evgeny's Theory of Everything</h1>
+<p align="center">
+  <sub>RFT-SIRM / RESEARCH SYNTHESIS / SPECTRAL INVARIANTS · EVIDENCE</sub>
+</p>
 
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+<p align="center">
+  <a href="DISSERTATION.md"><img src="docs/badges/dissertation.svg" width="151" height="31" alt="Research dissertation for the RFT-SIRM programme"></a>&nbsp;&nbsp;
+  <a href="CURRENT_EVIDENCE.md"><img src="docs/badges/current-evidence.svg" width="151" height="31" alt="Current evidence ledger with source pins and proof boundaries"></a>&nbsp;&nbsp;
+  <a href="https://github.com/RFT-SIRM/Evgeny-Theorem/blob/f3f0442c2070d938d72a7487260d1a50784ab687/THEOREM.md"><img src="docs/badges/su2-gasket.svg" width="151" height="31" alt="Pinned SU2 gasket fourth-moment theorem for all levels and angles"></a>&nbsp;&nbsp;
+  <a href="https://github.com/RFT-SIRM/Evgeny-Theorem/blob/f3f0442c2070d938d72a7487260d1a50784ab687/formalization/EvgenyTheorem/SimplexArithmetic.lean"><img src="docs/badges/simplex-h4.svg" width="151" height="31" alt="Pinned Lean proof of the fourth-moment theorem on Sierpinski simplices in every dimension"></a>&nbsp;&nbsp;
+  <a href="https://github.com/RFT-SIRM/Phi-Genesis/commit/4f4226e9eb967bf6e95381c049f10ce1f65d0a7d"><img src="docs/badges/phi-genesis.svg" width="151" height="31" alt="Pinned Phi Genesis signed spectral limit and quadratic root shift results"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RFT-SIRM/RFT-Cosmology-Genesis/blob/2a7782a8a56181313808019202089f167cf09cc2/formalization/lean/CosmologyGenesis.lean"><img src="docs/badges/cosmology-invariant.svg" width="151" height="31" alt="Pinned Lean theorem for the exact scalar invariant limit and finite remainder"></a>&nbsp;&nbsp;
+  <a href="https://github.com/RFT-SIRM/General-Field-Theory/commit/40fe4fe048e0a4a552f8d412499c9464f58def3b"><img src="docs/badges/field-theory-part-iv.svg" width="151" height="31" alt="Pinned General Field Theory Part Four written proofs and exact certificates for orders four through twenty"></a>&nbsp;&nbsp;
+  <a href=".github/workflows/lean-formalization.yml"><img src="docs/badges/pinned-lean-build.svg" width="151" height="31" alt="Workflow building the pinned Evgeny Theorem Lean source"></a>&nbsp;&nbsp;
+  <a href="computational/HIGHER_MOMENT_MODULAR_CERTIFICATE.md"><img src="docs/badges/modular-certificates.svg" width="151" height="31" alt="Exact modular and Chinese remainder certificates for higher moments including H10 and H12"></a>&nbsp;&nbsp;
+  <a href="README.md#higher-moment-holdouts"><img src="docs/badges/numerical-holdouts.svg" width="151" height="31" alt="Reproducible higher-moment numerical holdout reports including sparse level seven"></a>
+</p>
+
 
 **A unified research program for recursive operators, spectral invariants, and higher-moment trace laws.**
 
